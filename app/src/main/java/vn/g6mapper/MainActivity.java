@@ -34,6 +34,11 @@ public class MainActivity extends Activity {
         open.setOnClickListener(v -> startActivity(new Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS)));
         box.addView(open);
 
+        Button probe = new Button(this);
+        probe.setText("Dò giao thức Bluetooth");
+        probe.setOnClickListener(v -> startActivity(new Intent(this, ProbeActivity.class)));
+        box.addView(probe);
+
         stickLog = new TextView(this);
         keyLog = new TextView(this);
         box.addView(stickLog);
